@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Include shared preferences -->
+    <include domain="sharedpref" path="."/>
+
+    <!-- Include database if you have one -->
+    <include domain="database" path="."/>
+
+    <!-- Include files in the internal storage -->
+    <include domain="file" path="transcripts/"/>
+
+    <!-- Exclude sensitive data -->
+    <exclude domain="sharedpref" path="device_id.xml"/>
+</full-backup-content>

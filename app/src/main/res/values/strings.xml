@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">viviai</string>
+    <string name="send">Send Message</string>
+    <string name="voice_input">Voice Input</string>
+    <string name="settings">Settings</string>
+    <string name="ai_message">AI Response/Translation</string>
+    <string name="user_message">User Query</string>
+    <string name="type_a_message_or_speak">Type a message or speak...</string>
+    <string name="tap_to_speak">Tap to enable voice</string>
+</resources>
